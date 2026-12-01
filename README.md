@@ -294,6 +294,15 @@ offline-chatbot/
 - **ESLint** - Code linting
 - **TypeScript** - Type checking
 
+## Additional Resources
+
+- **[Getting Started with Ollama - Blog Post](https://medium.com/@mrmendoza-dev/offline-chatbots-with-ollama-52dd18f97933)**
+- **[Ollama Official Website](https://ollama.com/)**
+- **[Ollama Model Library](https://ollama.com/library)**
+- **[Ollama JS Documentation](https://github.com/ollama/ollama-js)**
+- **[WebLLM Official Website](https://webllm.ai/)**
+- **[WebLLM GitHub Repository](https://github.com/mlc-ai/web-llm)**
+
 ## License
 
 MIT License - see LICENSE file for details
